@@ -1,0 +1,44 @@
+# Pre-commit hook: identity guard + secret scanning
+# Generic fleet template — works on any repo with gitleaks installed.
+# Bypass: SKIP_IDENTITY_GUARD=1 (operator override only)
+
+# --- Guard 0a: Deterministic commit identity block ---
+# Only Reuben Bowlby <reuben@hummbl.io> is permitted as commit author/committer.
+# Blocks any other identity (Devin AI, codex, Claude, agent bots, personal accounts).
+if [ "${SKIP_IDENTITY_GUARD:-0}" != "1" ]; then
+  REQUIRED_NAME="Reuben Bowlby"
+  REQUIRED_EMAIL="reuben@hummbl.io"
+  ACTUAL_NAME=$(git config user.name 2>/dev/null || echo "")
+  ACTUAL_EMAIL=$(git config user.email 2>/dev/null || echo "")
+  if [ "$ACTUAL_NAME" != "$REQUIRED_NAME" ] || [ "$ACTUAL_EMAIL" != "$REQUIRED_EMAIL" ]; then
+    echo ""
+    echo "BLOCKED [Guard 0a]: Commit identity does not match the permitted identity."
+    echo "  Required:  $REQUIRED_NAME <$REQUIRED_EMAIL>"
+    echo "  Detected:  $ACTUAL_NAME <$ACTUAL_EMAIL>"
+    echo ""
+    echo "Only Reuben Bowlby <reuben@hummbl.io> may commit on this account."
+    echo "Set the correct identity:"
+    echo "  git -c user.name='Reuben Bowlby' -c user.email='reuben@hummbl.io' commit ..."
+    echo ""
+    echo "Bypass (operator only): SKIP_IDENTITY_GUARD=1 git commit ..."
+    exit 1
+  fi
+fi
+
+ROOT="$(git rev-parse --show-toplevel)"
+
+# 1. Secret scanning via gitleaks (if installed)
+if command -v gitleaks >/dev/null 2>&1; then
+  echo "?? Scanning staged files for secrets..."
+  if ! gitleaks protect --staged --config "$ROOT/.gitleaks.toml" --verbose 2>&1; then
+    echo "? Gitleaks detected potential secrets in staged files!"
+    echo "   To review: gitleaks protect --staged --config $ROOT/.gitleaks.toml --verbose"
+    echo "   To bypass (NOT RECOMMENDED): git commit --no-verify"
+    exit 1
+  fi
+  echo "? Secret scan passed."
+else
+  echo "?? gitleaks not installed — skipping secret scan (install with: brew install gitleaks)"
+fi
+
+exit 0

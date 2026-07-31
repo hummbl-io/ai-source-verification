@@ -1,0 +1,54 @@
+# Lint commit message against Conventional Commits format
+# Generic fleet template — requires commitlint installed (npm install -D commitlint @commitlint/config-conventional)
+
+echo "?? Validating commit message format..."
+
+ROOT="$(git rev-parse --show-toplevel)"
+
+# Read the commit message from the file passed as first argument
+COMMIT_MSG_FILE="$1"
+COMMIT_MSG=$(cat "$COMMIT_MSG_FILE")
+
+# Skip merge commits
+if echo "$COMMIT_MSG" | grep -q "^Merge "; then
+  exit 0
+fi
+
+# Skip revert commits
+if echo "$COMMIT_MSG" | grep -q "^Revert "; then
+  exit 0
+fi
+
+# Try commitlint if available
+if [ -f "$ROOT/node_modules/.bin/commitlint" ] || command -v commitlint >/dev/null 2>&1; then
+  cd "$ROOT" && echo "$COMMIT_MSG" | npx commitlint --verbose 2>&1
+  COMMITLINT_RESULT=$?
+  if [ $COMMITLINT_RESULT -ne 0 ]; then
+    echo "? Commit message does not follow Conventional Commits format!"
+    echo "   Expected format: type(scope): description"
+    echo "   Types: feat, fix, docs, style, refactor, perf, test, chore, ci, build, revert"
+    echo "   To bypass (NOT RECOMMENDED): git commit --no-verify"
+    exit 1
+  fi
+else
+  # Fallback: basic regex validation (no node required)
+  # Validates: type(scope): subject  OR  type: subject
+  TYPE_PATTERN='^(feat|fix|docs|style|refactor|perf|test|chore|ci|build|revert)(\(.+\))?: .+'
+  if ! echo "$COMMIT_MSG" | head -1 | grep -qE "$TYPE_PATTERN"; then
+    echo "? Commit message does not follow Conventional Commits format!"
+    echo "   Expected: type(scope): description"
+    echo "   Types: feat, fix, docs, style, refactor, perf, test, chore, ci, build, revert"
+    echo "   Example: feat(auth): add OAuth2 login flow"
+    echo ""
+    echo "   To bypass (NOT RECOMMENDED): git commit --no-verify"
+    exit 1
+  fi
+  # Check subject length
+  SUBJECT=$(echo "$COMMIT_MSG" | head -1 | sed 's/^[^:]*: //')
+  if [ ${#SUBJECT} -gt 100 ]; then
+    echo "? Commit subject too long (${#SUBJECT} chars, max 100)"
+    exit 1
+  fi
+fi
+
+exit 0
