@@ -51,3 +51,15 @@ All content is exploratory unless later adopted through a reviewed governance pa
 ## Change Receipt
 
 This README now clarifies source verification for first-time visitors, explains the repository's relationship to C2PA/content authenticity, and links the v0.1 schema, example packet, boundary notes, and contribution guidance.
+
+
+---
+
+## Author
+
+**Reuben Bowlby** — Founder, [HUMMBL](https://github.com/hummbl-io)
+
+- GitHub: [@hummbl-dev](https://github.com/hummbl-dev)
+- X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
+- LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
+- Website: [hummbl.io](https://www.hummbl.io)
