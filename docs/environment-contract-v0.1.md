@@ -2,8 +2,8 @@
 
 **Status: CANDIDATE — DO NOT ADOPT YET**
 
-Issue: hummbl-dev/ai-source-verification#15
-Parent issue: hummbl-dev/ai-source-verification#9
+Issue: hummbl-io/ai-source-verification#15
+Parent issue: hummbl-io/ai-source-verification#9
 
 ## Context
 
@@ -76,9 +76,9 @@ enforcement:
 
 ## Related
 
-- `hummbl-dev/ai-source-verification#9` — parent issue
-- `hummbl-dev/ai-source-verification#10` — TrainingRunReceipt (sibling)
-- `hummbl-dev/ai-source-verification#14` — EvalReceipt (sibling)
+- `hummbl-io/ai-source-verification#9` — parent issue
+- `hummbl-io/ai-source-verification#10` — TrainingRunReceipt (sibling)
+- `hummbl-io/ai-source-verification#14` — EvalReceipt (sibling)
 
 ## Fact posture
 
@@ -86,6 +86,6 @@ Derived from issue #15 and Prime Intellect architecture map. Schema is candidate
 
 ## Receipt
 
-- **Issue**: hummbl-dev/ai-source-verification#15
+- **Issue**: hummbl-io/ai-source-verification#15
 - **Schema sections**: 6 (dataset, harness, rubric, linkage, governance, enforcement)
 - **Review status**: PENDING

@@ -2,11 +2,11 @@
 
 **Status: CANDIDATE ASSURANCE PROTOCOL — NO MODEL RELEASE — NON-CANONICAL**
 
-Issue: hummbl-dev/ai-source-verification#19
-Parent coordination: hummbl-dev/hummbl-dev#145
-Source registry: hummbl-dev/hummbl-bibliography#77
-Claim/evidence schema: hummbl-dev/claim-evidence-ledger#8
-Ontology/API: hummbl-dev/knowledge-as-code#6
+Issue: hummbl-io/ai-source-verification#19
+Parent coordination: hummbl-io/hummbl-io#145
+Source registry: hummbl-io/hummbl-bibliography#77
+Claim/evidence schema: hummbl-io/claim-evidence-ledger#8
+Ontology/API: hummbl-io/knowledge-as-code#6
 
 ## Objective
 
@@ -214,11 +214,11 @@ Agreement among multiple agents using shared sources is not independent replicat
 
 ## Cross-repo dependencies
 
-- `hummbl-dev/hummbl-dev#145` — peptide science infrastructure (parent)
-- `hummbl-dev/hummbl-bibliography#77` — source registry
-- `hummbl-dev/claim-evidence-ledger#8` — claim/evidence schema
-- `hummbl-dev/claim-evidence-ledger#9` — seed records
-- `hummbl-dev/knowledge-as-code#6` — ontology/API
+- `hummbl-io/hummbl-io#145` — peptide science infrastructure (parent)
+- `hummbl-io/hummbl-bibliography#77` — source registry
+- `hummbl-io/claim-evidence-ledger#8` — claim/evidence schema
+- `hummbl-io/claim-evidence-ledger#9` — seed records
+- `hummbl-io/knowledge-as-code#6` — ontology/API
 
 ## Fact posture
 
@@ -226,7 +226,7 @@ This is a candidate assurance protocol derived from issue #19. No model training
 
 ## Receipt
 
-- **Issue**: hummbl-dev/ai-source-verification#19
+- **Issue**: hummbl-io/ai-source-verification#19
 - **Dataset manifest fields**: 25+
 - **Split strategies**: 9
 - **Source verification rules**: 8

@@ -3,7 +3,7 @@
 ## Receipt Metadata
 - Packet ID: `prime-intellect-owned-optimization-loop-2026-07-08`
 - Receipt date: `2026-07-08`
-- Repository: `hummbl-dev/ai-source-verification`
+- Repository: `hummbl-io/ai-source-verification`
 - Working branch: `docs/codex/issue-5-readme-clarity`
 
 ## Source posture

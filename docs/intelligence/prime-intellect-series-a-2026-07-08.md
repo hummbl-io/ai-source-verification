@@ -4,7 +4,7 @@
 - Receipt ID: `prime-intellect-series-a-2026-07-08`
 - Date observed: `2026-07-08`
 - Source anchor date: `2026-07-08`
-- Repo: `hummbl-dev/ai-source-verification`
+- Repo: `hummbl-io/ai-source-verification`
 - Working branch: `docs/codex/issue-5-readme-clarity`
 - Output kind: `bounded source packet receipt`
 

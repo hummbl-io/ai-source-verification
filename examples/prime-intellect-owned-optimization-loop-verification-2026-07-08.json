@@ -8,7 +8,7 @@
     "scope": "Single candidate verification packet for Prime Intellect’s July 8, 2026 Series A and related technical artifact claims."
   },
   "authority": {
-    "producer": "hummbl-dev/ai-source-verification",
+    "producer": "hummbl-io/ai-source-verification",
     "basis": "Manual capture from public sources plus human/agent review of claim posture."
   },
   "verificationContract": {

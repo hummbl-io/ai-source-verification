@@ -74,7 +74,7 @@ Learn more at [hummbl.io](https://www.hummbl.io).
 
 **Reuben Bowlby** — Founder, [HUMMBL](https://github.com/hummbl-io)
 
-- GitHub: [@hummbl-dev](https://github.com/hummbl-dev)
+- GitHub: [@hummbl-io](https://github.com/hummbl-io)
 - X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
 - LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
 - Website: [hummbl.io](https://www.hummbl.io)

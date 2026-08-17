@@ -2,8 +2,8 @@
 
 **Status: CANDIDATE — DO NOT ADOPT YET**
 
-Issue: hummbl-dev/ai-source-verification#10
-Parent issue: hummbl-dev/ai-source-verification#9
+Issue: hummbl-io/ai-source-verification#10
+Parent issue: hummbl-io/ai-source-verification#9
 
 ## Context
 
@@ -84,9 +84,9 @@ receipt_linkage:
 
 ## Related
 
-- `hummbl-dev/ai-source-verification#9` — parent issue
-- `hummbl-dev/ai-source-verification#14` — EvalReceipt (sibling)
-- `hummbl-dev/ai-source-verification#15` — EnvironmentContract (sibling)
+- `hummbl-io/ai-source-verification#9` — parent issue
+- `hummbl-io/ai-source-verification#14` — EvalReceipt (sibling)
+- `hummbl-io/ai-source-verification#15` — EnvironmentContract (sibling)
 
 ## Fact posture
 
@@ -94,7 +94,7 @@ Derived from issue #10 and Prime Intellect architecture map. Schema is candidate
 
 ## Receipt
 
-- **Issue**: hummbl-dev/ai-source-verification#10
+- **Issue**: hummbl-io/ai-source-verification#10
 - **Schema sections**: 6 (metadata, dataset, config, trace, outcome, linkage)
 - **Governing control**: no-claim-without-run-record
 - **Review status**: PENDING

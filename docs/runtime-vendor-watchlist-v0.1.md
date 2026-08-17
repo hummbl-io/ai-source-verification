@@ -2,8 +2,8 @@
 
 **Status: CANDIDATE — DO NOT ADOPT YET**
 
-Issue: hummbl-dev/ai-source-verification#13
-Parent issue: hummbl-dev/ai-source-verification#9
+Issue: hummbl-io/ai-source-verification#13
+Parent issue: hummbl-io/ai-source-verification#9
 
 ## Context
 
@@ -96,8 +96,8 @@ local_audit_status:
 
 ## Related
 
-- `hummbl-dev/ai-source-verification#9` — parent issue
-- `hummbl-dev/ai-source-verification#12` — Ownward Voice Runtime boundary (sibling)
+- `hummbl-io/ai-source-verification#9` — parent issue
+- `hummbl-io/ai-source-verification#12` — Ownward Voice Runtime boundary (sibling)
 
 ## Fact posture
 
@@ -105,7 +105,7 @@ Derived from issue #13 and Prime Intellect architecture map. Watchlist is candid
 
 ## Receipt
 
-- **Issue**: hummbl-dev/ai-source-verification#13
+- **Issue**: hummbl-io/ai-source-verification#13
 - **Vendor entries**: 4 (Prime Intellect, OpenAI GPT-Live, Anthropic, local NIM)
 - **Disclosure template fields**: 10+
 - **Review status**: PENDING

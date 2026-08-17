@@ -2,8 +2,8 @@
 
 **Status: CANDIDATE — DO NOT ADOPT YET**
 
-Issue: hummbl-dev/ai-source-verification#11
-Parent issue: hummbl-dev/ai-source-verification#9
+Issue: hummbl-io/ai-source-verification#11
+Parent issue: hummbl-io/ai-source-verification#9
 
 ## Context
 
@@ -71,10 +71,10 @@ receipt_linkage:
 
 ## Related
 
-- `hummbl-dev/ai-source-verification#9` — parent issue
-- `hummbl-dev/ai-source-verification#10` — TrainingRunReceipt (sibling)
-- `hummbl-dev/ai-source-verification#14` — EvalReceipt (sibling)
-- `hummbl-dev/ai-source-verification#15` — EnvironmentContract (sibling)
+- `hummbl-io/ai-source-verification#9` — parent issue
+- `hummbl-io/ai-source-verification#10` — TrainingRunReceipt (sibling)
+- `hummbl-io/ai-source-verification#14` — EvalReceipt (sibling)
+- `hummbl-io/ai-source-verification#15` — EnvironmentContract (sibling)
 
 ## Fact posture
 
@@ -82,6 +82,6 @@ Derived from issue #11 and Prime Intellect architecture map. Profile is candidat
 
 ## Receipt
 
-- **Issue**: hummbl-dev/ai-source-verification#11
+- **Issue**: hummbl-io/ai-source-verification#11
 - **Schema sections**: 6 (scope, authority, consent, rollback, validation, linkage)
 - **Review status**: PENDING
