@@ -3,8 +3,8 @@
 ## Receipt Metadata
 - Receipt ID: `prime-intellect-owned-optimization-loop-bounded-2026-07-08`
 - Scope date: `2026-07-08`
-- Scope: `hummbl-dev source-packet + architecture-watch for Prime Intellect public artifacts`
-- Repo: `C:\Users\Owner\PROJECTS\ai-source-verification`
+- Scope: `hummbl-io source-packet + architecture-watch for Prime Intellect public artifacts`
+- Repo: `<HOME_DIR>\PROJECTS\ai-source-verification`
 - Branch: `docs/codex/issue-5-readme-clarity`
 
 ## Boundary and posture

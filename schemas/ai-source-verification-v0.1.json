@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/hummbl-dev/ai-source-verification/schemas/ai-source-verification-v0.1.json",
+  "$id": "https://github.com/hummbl-io/ai-source-verification/schemas/ai-source-verification-v0.1.json",
   "title": "AI Source Verification Packet v0.1",
   "description": "Candidate schema for a reviewable, testable, agent-operable verification packet for AI-mediated work. Non-canon.",
   "type": "object",

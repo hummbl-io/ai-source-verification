@@ -2,8 +2,8 @@
 
 **Status: CANDIDATE — DO NOT ADOPT YET**
 
-Issue: hummbl-dev/ai-source-verification#12
-Parent issue: hummbl-dev/ai-source-verification#9
+Issue: hummbl-io/ai-source-verification#12
+Parent issue: hummbl-io/ai-source-verification#9
 
 ## Context
 
@@ -77,9 +77,9 @@ data_handling:
 
 ## Related
 
-- `hummbl-dev/ai-source-verification#9` — parent issue
-- `hummbl-dev/ai-source-verification#10` — TrainingRunReceipt (sibling)
-- `hummbl-dev/ai-source-verification#13` — RuntimeVendor Watchlist (sibling)
+- `hummbl-io/ai-source-verification#9` — parent issue
+- `hummbl-io/ai-source-verification#10` — TrainingRunReceipt (sibling)
+- `hummbl-io/ai-source-verification#13` — RuntimeVendor Watchlist (sibling)
 
 ## Fact posture
 
@@ -87,6 +87,6 @@ Derived from issue #12 and Prime Intellect architecture map. Boundary is candida
 
 ## Receipt
 
-- **Issue**: hummbl-dev/ai-source-verification#12
+- **Issue**: hummbl-io/ai-source-verification#12
 - **Schema sections**: 6 (consent, rule, boundary, receipts, override, data handling)
 - **Review status**: PENDING
