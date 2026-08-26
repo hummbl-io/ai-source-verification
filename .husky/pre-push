@@ -1,0 +1,42 @@
+# Pre-push hook: run tests if they exist
+# Generic fleet template — auto-detects test framework
+
+echo "?? Running pre-push checks..."
+
+ROOT="$(git rev-parse --show-toplevel)"
+
+# 1. Secret scan on all commits being pushed (if gitleaks available)
+if command -v gitleaks >/dev/null 2>&1; then
+  echo "   Scanning commits for secrets..."
+  if ! gitleaks detect --source "$ROOT" --no-banner --verbose 2>&1; then
+    echo "? Gitleaks detected secrets in commit history!"
+    echo "   To bypass (NOT RECOMMENDED): git push --no-verify"
+    exit 1
+  fi
+fi
+
+# 2. Run tests if a test framework is detected
+if [ -f "$ROOT/package.json" ] && [ -f "$ROOT/node_modules/.bin/npm" ]; then
+  echo "   Running npm test..."
+  cd "$ROOT" && npm test 2>&1
+  TEST_RESULT=$?
+  if [ $TEST_RESULT -ne 0 ]; then
+    echo "? Tests failed. Push blocked."
+    echo "   To bypass (NOT RECOMMENDED): git push --no-verify"
+    exit 1
+  fi
+elif [ -f "$ROOT/pytest.ini" ] || [ -f "$ROOT/setup.cfg" ] || [ -f "$ROOT/pyproject.toml" ]; then
+  if command -v pytest >/dev/null 2>&1; then
+    echo "   Running pytest..."
+    cd "$ROOT" && pytest --tb=short 2>&1
+    TEST_RESULT=$?
+    if [ $TEST_RESULT -ne 0 ]; then
+      echo "? Tests failed. Push blocked."
+      echo "   To bypass (NOT RECOMMENDED): git push --no-verify"
+      exit 1
+    fi
+  fi
+fi
+
+echo "? Pre-push checks passed. Push allowed."
+exit 0
