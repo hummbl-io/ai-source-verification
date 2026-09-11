@@ -1,5 +1,15 @@
+# --- Vendor attribution check (fleet canonical, from apex-nexus) ---
+COMMIT_MSG_BODY=$(cat "$1")
+if echo "$COMMIT_MSG_BODY" | grep -qiE "Generated[- ](with|by)|Co-Authored-By:.*(Devin|Claude|Codex|OpenCode|Copilot|Gemini|OpenAI|Anthropic|Cognition)" ; then
+  echo "ERROR: Vendor attribution detected in commit message body."
+  echo "Remove 'Generated with/by' and 'Co-Authored-By' lines for any agent or vendor."
+  echo "See: ~/.agents/rules/no-vendor-attribution.md"
+  exit 1
+fi
+# --- End vendor attribution check ---
+
 # Lint commit message against Conventional Commits format
-# Generic fleet template — requires commitlint installed (npm install -D commitlint @commitlint/config-conventional)
+# Generic fleet template Ã¢â‚¬â€ requires commitlint installed (npm install -D commitlint @commitlint/config-conventional)
 
 echo "?? Validating commit message format..."
 
@@ -52,3 +62,4 @@ else
 fi
 
 exit 0
+
