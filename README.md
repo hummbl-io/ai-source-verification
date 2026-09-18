@@ -26,7 +26,7 @@ Early public seed repository. Candidate namespace only.
 
 - Schema: [schemas/ai-source-verification-v0.1.json](./schemas/ai-source-verification-v0.1.json)
 - Example packet: [examples/verification-packet-v0.1.example.json](./examples/verification-packet-v0.1.example.json)
-- Boundary notes: [docs/v0.1-boundary.md](./docs/v0.1-boundary.md)
+- Boundary notes: [docs/v0.1-boundary.md](docs/policy/v0.1-boundary.md)
 - Contribution process: [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 ## Goals

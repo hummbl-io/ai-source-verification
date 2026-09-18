@@ -88,5 +88,5 @@
 
 ## Artifacts
 - Packet example: `examples/prime-intellect-owned-optimization-loop-verification-2026-07-08.json`
-- Architecture watch doc: `docs/prime-intellect-owned-optimization-loop-architecture-watch-2026-07-08.md`
+- Architecture watch doc: `docs/architecture/prime-intellect-owned-optimization-loop-architecture-watch-2026-07-08.md`
 - Receipt companion: `receipts/prime-intellect-owned-optimization-loop-2026-07-08-receipt.md`
