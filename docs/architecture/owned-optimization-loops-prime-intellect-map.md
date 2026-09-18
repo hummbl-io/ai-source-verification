@@ -70,4 +70,4 @@ Date boundary: 2026-07-08
 
 ## Source artifacts
 - See `docs/intelligence/prime-intellect-series-a-2026-07-08.md`
-- See `docs/prime-intellect-owned-optimization-loop-architecture-watch-2026-07-08.md`
+- See `docs/architecture/prime-intellect-owned-optimization-loop-architecture-watch-2026-07-08.md`
