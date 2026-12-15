@@ -4,9 +4,9 @@
 
 Issue: hummbl-io/ai-source-verification#19
 Parent coordination: hummbl-io/hummbl-io#145
-Source registry: hummbl-io/hummbl-bibliography#77
-Claim/evidence schema: hummbl-io/claim-evidence-ledger#8
-Ontology/API: hummbl-io/knowledge-as-code#6
+Source registry: hummbl-io/hummbl-bibliography (internal repo — fleet members only)#77
+Claim/evidence schema: hummbl-io/claim-evidence-ledger (internal repo — fleet members only)#8
+Ontology/API: hummbl-io/knowledge-as-code (internal repo — fleet members only)#6
 
 ## Objective
 
@@ -215,10 +215,10 @@ Agreement among multiple agents using shared sources is not independent replicat
 ## Cross-repo dependencies
 
 - `hummbl-io/hummbl-io#145` — peptide science infrastructure (parent)
-- `hummbl-io/hummbl-bibliography#77` — source registry
-- `hummbl-io/claim-evidence-ledger#8` — claim/evidence schema
-- `hummbl-io/claim-evidence-ledger#9` — seed records
-- `hummbl-io/knowledge-as-code#6` — ontology/API
+- `hummbl-io/hummbl-bibliography (internal repo — fleet members only)#77` — source registry
+- `hummbl-io/claim-evidence-ledger (internal repo — fleet members only)#8` — claim/evidence schema
+- `hummbl-io/claim-evidence-ledger (internal repo — fleet members only)#9` — seed records
+- `hummbl-io/knowledge-as-code (internal repo — fleet members only)#6` — ontology/API
 
 ## Fact posture
 
