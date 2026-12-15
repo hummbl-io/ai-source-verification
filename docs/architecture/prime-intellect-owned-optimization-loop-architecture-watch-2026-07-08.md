@@ -20,15 +20,15 @@ Does Prime Intellect’s public positioning around owned RL optimization loops, 
 
 ## Source receipts (accessed 2026-07-08)
 
-1. `SOURCE_CLAIM`: https://www.primeintellect.ai/blog/series-a  
+1. `SOURCE_CLAIM`: https://www.primeintellect.ai/blog/series-a
    - Series A, investors, and funded-stack framing.
-2. `SOURCE_CLAIM`: https://www.primeintellect.ai/case-study/ramp  
+2. `SOURCE_CLAIM`: https://www.primeintellect.ai/case-study/ramp
    - FastAsk spreadsheet retrieval case study claims.
-3. `EXTERNALLY_REPORTED`: https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/  
-4. `EXTERNALLY_REPORTED`: https://www.intelcapital.com/prime-intellect-the-full-stack-for-training-and-deploying-self-improving-agents/  
-5. `SOURCE_CLAIM`: https://github.com/PrimeIntellect-ai/verifiers  
-6. `SOURCE_CLAIM`: https://github.com/PrimeIntellect-ai/prime-rl  
-7. `SOURCE_CLAIM`: https://docs.primeintellect.ai/tutorials-environments/environments  
+3. `EXTERNALLY_REPORTED`: https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/
+4. `EXTERNALLY_REPORTED`: https://www.intelcapital.com/prime-intellect-the-full-stack-for-training-and-deploying-self-improving-agents/
+5. `SOURCE_CLAIM`: https://github.com/PrimeIntellect-ai/verifiers
+6. `SOURCE_CLAIM`: https://github.com/PrimeIntellect-ai/prime-rl
+7. `SOURCE_CLAIM`: https://docs.primeintellect.ai/tutorials-environments/environments
 
 ## Verification posture
 
