@@ -78,3 +78,7 @@ Learn more at [hummbl.io](https://www.hummbl.io).
 - X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
 - LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
 - Website: [hummbl.io](https://www.hummbl.io)
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
