@@ -27,7 +27,13 @@ jobs:
       - name: Check for common issues
         run: |
           find . -type f -size +1M -not -path './.git/*' -not -path './node_modules/*' -print0 | while IFS= read -r -d '' f; do
-            echo "::warning file=$f::Large file detected (>1MB)"
+            # Encode the filename as one GitHub Actions annotation property.
+            f="${f//'%'/'%25'}"
+            f="${f//$'\r'/'%0D'}"
+            f="${f//$'\n'/'%0A'}"
+            f="${f//':'/'%3A'}"
+            f="${f//','/'%2C'}"
+            printf '::warning file=%s::Large file detected (>1MB)\n' "$f"
           done
           if grep -rqE '^(<<<<<<<|=======|>>>>>>>)' . --include='*.py' --include='*.js' --include='*.ts' --include='*.md' 2>/dev/null; then
             echo "::error::Merge conflict markers detected"
