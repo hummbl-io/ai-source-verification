@@ -11,12 +11,12 @@ permissions:
 
 jobs:
   validate:
-    runs-on: [self-hosted, Linux]
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Check for secrets
         run: |
-          if grep -rE '(ghp_[0-9a-zA-Z]{36}|sk-[0-9a-zA-Z]{48}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)' \
+          if grep -rqE '(ghp_[0-9a-zA-Z]{36}|sk-[0-9a-zA-Z]{48}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)' \
             --include='*.py' --include='*.js' --include='*.ts' --include='*.sh' \
             --include='*.yml' --include='*.yaml' --include='*.json' --include='*.toml' \
             --include='*.env' --include='*.cfg' --include='*.conf' \
@@ -26,16 +26,16 @@ jobs:
           fi
       - name: Check for common issues
         run: |
-          find . -type f -size +1M -not -path './.git/*' -not -path './node_modules/*' | while read f; do
+          find . -type f -size +1M -not -path './.git/*' -not -path './node_modules/*' -print0 | while IFS= read -r -d '' f; do
             echo "::warning file=$f::Large file detected (>1MB)"
           done
-          if grep -rE '^(<<<<<<<|=======|>>>>>>>)' . --include='*.py' --include='*.js' --include='*.ts' --include='*.md' 2>/dev/null; then
+          if grep -rqE '^(<<<<<<<|=======|>>>>>>>)' . --include='*.py' --include='*.js' --include='*.ts' --include='*.md' 2>/dev/null; then
             echo "::error::Merge conflict markers detected"
             exit 1
           fi
 
   python-tests:
-    runs-on: [self-hosted, Linux]
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
@@ -52,7 +52,7 @@ jobs:
           fi
 
   node-tests:
-    runs-on: [self-hosted, Linux]
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
