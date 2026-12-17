@@ -1,6 +1,6 @@
 # No-adoption audit stub: Prime Intellect `verifiers` + `prime-rl` (2026-07-08)
 
-Date observed: `2026-07-08`  
+Date observed: `2026-07-08`
 Scope: source packet and bounded feasibility/audit posture for Prime Intellect GitHub artifacts.
 
 ## Stance

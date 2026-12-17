@@ -1,6 +1,6 @@
 # No-adoption audit stub: `verifiers` + `prime-rl` (2026-07-08)
 
-Date observed: `2026-07-08`  
+Date observed: `2026-07-08`
 Scope: source-only, non-adoptive mapping and verification posture for Prime Intellect GitHub artifacts.
 
 ## Stance
@@ -34,7 +34,7 @@ Scope: source-only, non-adoptive mapping and verification posture for Prime Inte
 - Add bounded schema drafts for:
   - `Candidate EnvironmentContract`
   - `Candidate EvalReceipt`
-  - `Candidate TrainingRunReceipt`  
+  - `Candidate TrainingRunReceipt`
 - Mark all completed items with `LOCAL_AUDIT_REQUIRED -> VERIFIED` only after evidence is attached.
 
 ## Notes
