@@ -26,8 +26,28 @@ Early public seed repository. Candidate namespace only.
 
 - Schema: [schemas/ai-source-verification-v0.1.json](./schemas/ai-source-verification-v0.1.json)
 - Example packet: [examples/verification-packet-v0.1.example.json](./examples/verification-packet-v0.1.example.json)
-- Boundary notes: [docs/v0.1-boundary.md](docs/policy/v0.1-boundary.md)
+- Boundary notes: [docs/policy/v0.1-boundary.md](docs/policy/v0.1-boundary.md)
 - Contribution process: [CONTRIBUTING.md](./CONTRIBUTING.md)
+
+## Check the v0.1 packets
+
+Run these commands from the repository root with Python 3.12.
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install --require-hashes --only-binary=:all: -r tests/requirements.txt
+.venv/bin/python -I tests/test_packets.py -v
+```
+
+The tests check the Draft 2020-12 schema and every JSON file under
+`examples/`, `fixtures/valid/` and `fixtures/invalid/`. An invalid fixture must
+parse as JSON and fail schema validation. The original invalid fixture
+must fail specifically because it lacks `verificationContract`.
+
+After dependency installation, the tests use local files only. A pass
+establishes packet structure. Reviewers still need to check the claims,
+source history and [receipt](receipts/ai-source-verification-v0.1-packet-receipt.md)
+before signing off.
 
 ## Goals
 
