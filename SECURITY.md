@@ -2,13 +2,18 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in this project, please report it privately:
+Report suspected security issues privately to [reuben@hummbl.io](mailto:reuben@hummbl.io)
+using the [HUMMBL security policy](https://github.com/hummbl-io/.github/blob/main/SECURITY.md).
+**Keep details out of public issues, pull requests, and discussions.**
+The usual request to open or link an issue when contributing does not
+apply to private security reports.
 
-1. **Do not open a public GitHub issue.**
-2. Go to [Security Advisories](https://github.com/hummbl-io/ai-source-verification/security/advisories/new) and create a private security advisory.
-3. Include a description of the vulnerability, steps to reproduce, and potential impact.
+Include the affected revision, the schema or example involved, steps to
+reproduce the issue, and its potential impact. Use a synthetic packet.
+Exclude credentials, private source material, personal data, and internal receipts.
 
-You will receive a response within 48 hours. If the vulnerability is confirmed, a fix will be prioritized and a security advisory will be published after the fix is deployed.
+Expect an initial response within 48 hours. If we confirm a vulnerability,
+we will prioritize a fix and publish a security advisory after deploying it.
 
 ## License
 
